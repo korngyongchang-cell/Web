@@ -547,3 +547,4 @@
 
   window.initializePageUI = initializePageUI;
 })();
+
